@@ -2,9 +2,9 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://graffioh.com/blog/</id>
     <title>graffioh's blog</title>
-    <updated>2026-12-16T23:29:29.571Z</updated>
+    <updated>2026-12-17T21:24:43.927Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
-    <icon>https://graffioh.com/berto.png</icon>
+    <icon>https://graffioh.com/berto.png?v=2</icon>
     <entry>
         <title type="html"><![CDATA[Pflash v2]]></title>
         <id>https://www.lucebox.com/blog/pflash-v2</id>
